@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>TypeRush</title>
+    <link rel="icon" href="assets/favicon.svg" />
+    <link rel="stylesheet" href="style.css" />
+    <script defer src="paragraphs.js"></script>
+    <script defer src="script.js"></script>
+  </head>
+  <body>
+    <main>
+      <header>
+        <h1>
+          <img width="38" height="38" src="assets/favicon.svg" alt="" />
+          TypeRush
+        </h1>
+        <small>Typing practice</small>
+      </header>
+      <div class="row heading">
+        <h2>One minute. Your pace.</h2>
+        <b id="timer">60s</b>
+      </div>
+      <p id="hint" role="status">
+        Start the test, then copy the passage. The clock starts with your first
+        character.
+      </p>
+      <section>
+        <small id="topic"></small>
+        <p id="passage"></p>
+      </section>
+      <textarea
+        id="entry"
+        rows="4"
+        aria-label="Type the passage"
+        disabled
+        placeholder="Your text goes here…"
+        spellcheck="false"
+        autocapitalize="off"
+        autocomplete="off"
+      ></textarea>
+      <section id="result" hidden aria-live="polite"></section>
+      <div class="row">
+        <button id="start">Start Test</button
+        ><button class="secondary" id="restart" hidden>Restart Test</button
+        ><button id="new" class="secondary">New Paragraph</button>
+      </div>
+    </main>
+  </body>
+</html>
